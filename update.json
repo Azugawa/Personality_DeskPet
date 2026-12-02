@@ -1,88 +1,93 @@
 {
-  "version": "0.3.10",
-  "url": "https://gitee.com/shengge-zichuan/personality_-deskpet/releases/download/v0.3.10/DeskPet-Setup-0.3.10.exe",
-  "sha256": "cd934f6019de08709bf74d1355b96baeae36d7858b82f441777713f68a12b196",
+  "version": "0.4.0",
+  "sha256": "62c68d65ab3df476f2d99b403cb10c7f072a3072d5d16d48ff6c0755e660eb7a",
+  "url": "https://gitee.com/shengge-zichuan/personality_-deskpet/releases/download/v0.4.0/DeskPet-Setup-0.4.0.exe",
   "resource_update": {
     "format": 1,
-    "engine": "4.7.2",
-    "sha256": "8e4f5863d01d970edc7d9b6f6ec386a35fd838530c161e4996070240a49c5a24",
-    "chunk_size": 1048576,
     "chunks": [
       {
-        "url": "https://gitee.com/shengge-zichuan/personality_-deskpet/releases/download/v0.3.10/chunk-e4df3df3b5697a485ab48d45be031bb980120205c281ac4ef9823f79bff65e08.bin",
         "size": 1048576,
-        "sha256": "e4df3df3b5697a485ab48d45be031bb980120205c281ac4ef9823f79bff65e08"
+        "sha256": "95d5e8c4b3ca9e421bff2e97bef00a4164bd62c72d22b6859f5edda4a8bc0542",
+        "url": "https://gitee.com/shengge-zichuan/personality_-deskpet/releases/download/v0.4.0/chunk-95d5e8c4b3ca9e421bff2e97bef00a4164bd62c72d22b6859f5edda4a8bc0542.bin"
       },
       {
-        "url": "https://gitee.com/shengge-zichuan/personality_-deskpet/releases/download/v0.3.10/chunk-dfe802aad40dadde7692be8377b47787127db66c120b5dc1094af1e019e7eccc.bin",
         "size": 1048576,
-        "sha256": "dfe802aad40dadde7692be8377b47787127db66c120b5dc1094af1e019e7eccc"
+        "sha256": "dfe802aad40dadde7692be8377b47787127db66c120b5dc1094af1e019e7eccc",
+        "url": "https://gitee.com/shengge-zichuan/personality_-deskpet/releases/download/v0.4.0/chunk-dfe802aad40dadde7692be8377b47787127db66c120b5dc1094af1e019e7eccc.bin"
       },
       {
-        "url": "https://gitee.com/shengge-zichuan/personality_-deskpet/releases/download/v0.3.10/chunk-094801f593c91b8f45c4aa0a0676f8191d6325cf40fcab2e296b20219198c699.bin",
         "size": 1048576,
-        "sha256": "094801f593c91b8f45c4aa0a0676f8191d6325cf40fcab2e296b20219198c699"
+        "sha256": "094801f593c91b8f45c4aa0a0676f8191d6325cf40fcab2e296b20219198c699",
+        "url": "https://gitee.com/shengge-zichuan/personality_-deskpet/releases/download/v0.4.0/chunk-094801f593c91b8f45c4aa0a0676f8191d6325cf40fcab2e296b20219198c699.bin"
       },
       {
-        "url": "https://gitee.com/shengge-zichuan/personality_-deskpet/releases/download/v0.3.10/chunk-c13a4d5b6e78b62abe849eaffe751b0dda1ac3dfeac2c17b401de46e85681008.bin",
         "size": 1048576,
-        "sha256": "c13a4d5b6e78b62abe849eaffe751b0dda1ac3dfeac2c17b401de46e85681008"
+        "sha256": "c13a4d5b6e78b62abe849eaffe751b0dda1ac3dfeac2c17b401de46e85681008",
+        "url": "https://gitee.com/shengge-zichuan/personality_-deskpet/releases/download/v0.4.0/chunk-c13a4d5b6e78b62abe849eaffe751b0dda1ac3dfeac2c17b401de46e85681008.bin"
       },
       {
-        "url": "https://gitee.com/shengge-zichuan/personality_-deskpet/releases/download/v0.3.10/chunk-9ca999bf72e79fe172f60056ed07cf5be7e9299eb8b98aa7a30bc40fb1d6c2ac.bin",
         "size": 1048576,
-        "sha256": "9ca999bf72e79fe172f60056ed07cf5be7e9299eb8b98aa7a30bc40fb1d6c2ac"
+        "sha256": "9ca999bf72e79fe172f60056ed07cf5be7e9299eb8b98aa7a30bc40fb1d6c2ac",
+        "url": "https://gitee.com/shengge-zichuan/personality_-deskpet/releases/download/v0.4.0/chunk-9ca999bf72e79fe172f60056ed07cf5be7e9299eb8b98aa7a30bc40fb1d6c2ac.bin"
       },
       {
-        "url": "https://gitee.com/shengge-zichuan/personality_-deskpet/releases/download/v0.3.10/chunk-e6c5d3069a82b54db62672a6d2b340c5221d0af4445f4e00161c1eb83bf11eca.bin",
         "size": 1048576,
-        "sha256": "e6c5d3069a82b54db62672a6d2b340c5221d0af4445f4e00161c1eb83bf11eca"
+        "sha256": "e6c5d3069a82b54db62672a6d2b340c5221d0af4445f4e00161c1eb83bf11eca",
+        "url": "https://gitee.com/shengge-zichuan/personality_-deskpet/releases/download/v0.4.0/chunk-e6c5d3069a82b54db62672a6d2b340c5221d0af4445f4e00161c1eb83bf11eca.bin"
       },
       {
-        "url": "https://gitee.com/shengge-zichuan/personality_-deskpet/releases/download/v0.3.10/chunk-e8cca8ca90f12d00d59d4f8f54fafa8d6775422ea268dff090f5b84de01847fd.bin",
         "size": 1048576,
-        "sha256": "e8cca8ca90f12d00d59d4f8f54fafa8d6775422ea268dff090f5b84de01847fd"
+        "sha256": "e8cca8ca90f12d00d59d4f8f54fafa8d6775422ea268dff090f5b84de01847fd",
+        "url": "https://gitee.com/shengge-zichuan/personality_-deskpet/releases/download/v0.4.0/chunk-e8cca8ca90f12d00d59d4f8f54fafa8d6775422ea268dff090f5b84de01847fd.bin"
       },
       {
-        "url": "https://gitee.com/shengge-zichuan/personality_-deskpet/releases/download/v0.3.10/chunk-fc63569cc37fa3ef315f4369947cae0a58576678cf0c20c19be7052370696e04.bin",
         "size": 1048576,
-        "sha256": "fc63569cc37fa3ef315f4369947cae0a58576678cf0c20c19be7052370696e04"
+        "sha256": "fc63569cc37fa3ef315f4369947cae0a58576678cf0c20c19be7052370696e04",
+        "url": "https://gitee.com/shengge-zichuan/personality_-deskpet/releases/download/v0.4.0/chunk-fc63569cc37fa3ef315f4369947cae0a58576678cf0c20c19be7052370696e04.bin"
       },
       {
-        "url": "https://gitee.com/shengge-zichuan/personality_-deskpet/releases/download/v0.3.10/chunk-aa9c344561e855290eb6964733ed924ad3df0b6f52496e6cf339772ae9c6497a.bin",
         "size": 1048576,
-        "sha256": "aa9c344561e855290eb6964733ed924ad3df0b6f52496e6cf339772ae9c6497a"
+        "sha256": "aa9c344561e855290eb6964733ed924ad3df0b6f52496e6cf339772ae9c6497a",
+        "url": "https://gitee.com/shengge-zichuan/personality_-deskpet/releases/download/v0.4.0/chunk-aa9c344561e855290eb6964733ed924ad3df0b6f52496e6cf339772ae9c6497a.bin"
       },
       {
-        "url": "https://gitee.com/shengge-zichuan/personality_-deskpet/releases/download/v0.3.10/chunk-d43f24c8c60aa8f65d0119e0329481e9ac9d01083d6d86a2a2ffadbf6296368f.bin",
         "size": 1048576,
-        "sha256": "d43f24c8c60aa8f65d0119e0329481e9ac9d01083d6d86a2a2ffadbf6296368f"
+        "sha256": "44207f94945d6ad2263523e1d5cf33c43aaa795590b20529261d20c80ca6bf43",
+        "url": "https://gitee.com/shengge-zichuan/personality_-deskpet/releases/download/v0.4.0/chunk-44207f94945d6ad2263523e1d5cf33c43aaa795590b20529261d20c80ca6bf43.bin"
       },
       {
-        "url": "https://gitee.com/shengge-zichuan/personality_-deskpet/releases/download/v0.3.10/chunk-519e372e78f4751d369bb20c3446173ea770128c914ca8bec41de5b141a94121.bin",
         "size": 1048576,
-        "sha256": "519e372e78f4751d369bb20c3446173ea770128c914ca8bec41de5b141a94121"
+        "sha256": "599b7a333b33ab7b3699c5de3d4a4df4767a80e16ad2d8b400fbe4def773d7ba",
+        "url": "https://gitee.com/shengge-zichuan/personality_-deskpet/releases/download/v0.4.0/chunk-599b7a333b33ab7b3699c5de3d4a4df4767a80e16ad2d8b400fbe4def773d7ba.bin"
       },
       {
-        "url": "https://gitee.com/shengge-zichuan/personality_-deskpet/releases/download/v0.3.10/chunk-11102c5e6d03cfe6414294d6863c62c610f4da34fcbc49e25d64d3f8d9332c09.bin",
         "size": 1048576,
-        "sha256": "11102c5e6d03cfe6414294d6863c62c610f4da34fcbc49e25d64d3f8d9332c09"
+        "sha256": "710ab1ba5e342e91844f7754a09264c46dcd8c7aabdbdcb78911557ec9561b21",
+        "url": "https://gitee.com/shengge-zichuan/personality_-deskpet/releases/download/v0.4.0/chunk-710ab1ba5e342e91844f7754a09264c46dcd8c7aabdbdcb78911557ec9561b21.bin"
       },
       {
-        "url": "https://gitee.com/shengge-zichuan/personality_-deskpet/releases/download/v0.3.10/chunk-1cb0c3f82cf56e1d51c9fe2db51ed197167a9f40d7f677d67d2c19e986420763.bin",
         "size": 1048576,
-        "sha256": "1cb0c3f82cf56e1d51c9fe2db51ed197167a9f40d7f677d67d2c19e986420763"
+        "sha256": "d8e8c7a14ecb441cf3a90288ab91e83b2b183d660397a31b57cec2641943bed5",
+        "url": "https://gitee.com/shengge-zichuan/personality_-deskpet/releases/download/v0.4.0/chunk-d8e8c7a14ecb441cf3a90288ab91e83b2b183d660397a31b57cec2641943bed5.bin"
       },
       {
-        "url": "https://gitee.com/shengge-zichuan/personality_-deskpet/releases/download/v0.3.10/chunk-a96a2edd4b0e3319a70f81bef576e5058ed695354fddcf24c18d8c90cb67332f.bin",
         "size": 1048576,
-        "sha256": "a96a2edd4b0e3319a70f81bef576e5058ed695354fddcf24c18d8c90cb67332f"
+        "sha256": "67dbc7fd0fda3b99c7df85dd074f6b7c73b0a5908220a37bfcfb98ba39a36569",
+        "url": "https://gitee.com/shengge-zichuan/personality_-deskpet/releases/download/v0.4.0/chunk-67dbc7fd0fda3b99c7df85dd074f6b7c73b0a5908220a37bfcfb98ba39a36569.bin"
       },
       {
-        "url": "https://gitee.com/shengge-zichuan/personality_-deskpet/releases/download/v0.3.10/chunk-1adb6d3f15ca3dec744a841a64cbc59645daff5169b0a1904bc5dace10552f55.bin",
-        "size": 500576,
-        "sha256": "1adb6d3f15ca3dec744a841a64cbc59645daff5169b0a1904bc5dace10552f55"
+        "size": 1048576,
+        "sha256": "b86b38d30594ddfbb9bd178993f0a2c264b8ac52975c6bec7bd85e5d0c039acb",
+        "url": "https://gitee.com/shengge-zichuan/personality_-deskpet/releases/download/v0.4.0/chunk-b86b38d30594ddfbb9bd178993f0a2c264b8ac52975c6bec7bd85e5d0c039acb.bin"
+      },
+      {
+        "size": 747676,
+        "sha256": "717533ea276f299f6632c81534e01ee33daf1f2507b8a14273306152161beeac",
+        "url": "https://gitee.com/shengge-zichuan/personality_-deskpet/releases/download/v0.4.0/chunk-717533ea276f299f6632c81534e01ee33daf1f2507b8a14273306152161beeac.bin"
       }
-    ]
+    ],
+    "chunk_size": 1048576,
+    "engine": "4.7.2",
+    "sha256": "72b5e7f8c48c4a375d8cb479da6156c27096b6a0277d4f46b40f232cd32a4506"
   }
 }
