@@ -2,6 +2,7 @@ class_name PetMenu
 extends CanvasLayer
 signal action_selected(activity_id: String)
 var _popup: PopupPanel
+var _previous_buttons := 0
 var _content: Control
 var _entries: Array = []
 var _ids: Array[String] = []
@@ -18,6 +19,7 @@ func _ready() -> void:
 	_popup.borderless = true
 	_popup.add_theme_stylebox_override("panel", StyleBoxEmpty.new())
 	add_child(_popup)
+	_popup.focus_exited.connect(hide_menu)
 	_content = Control.new()
 	_content.mouse_default_cursor_shape = Control.CURSOR_CROSS
 	_content.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
@@ -59,7 +61,9 @@ func show_actions(entries: Array, _position: Vector2) -> void:
 	if pos.x + WIDTH > screen.end.x: pos.x -= WIDTH + 16
 	pos.x = clampi(pos.x, screen.position.x, maxi(screen.position.x, screen.end.x-WIDTH))
 	pos.y = clampi(pos.y, screen.position.y, maxi(screen.position.y, screen.end.y-height))
+	_previous_buttons = DisplayServer.mouse_get_button_state()
 	_popup.popup(Rect2i(pos, Vector2i(WIDTH, height)))
+	_popup.grab_focus()
 
 func _select(id: String) -> void:
 	hide_menu()
@@ -72,10 +76,22 @@ func is_menu_visible() -> bool:
 
 
 func _process(_delta: float) -> void:
-	if is_menu_visible(): _refresh_work_label(_content)
+	if not is_menu_visible():
+		return
+	var buttons := int(DisplayServer.mouse_get_button_state())
+	var pressed := buttons & ~_previous_buttons
+	_previous_buttons = buttons
+	var click_mask := MOUSE_BUTTON_MASK_LEFT | MOUSE_BUTTON_MASK_RIGHT | MOUSE_BUTTON_MASK_MIDDLE
+	if pressed & click_mask:
+		var bounds := Rect2i(_popup.position, _popup.size)
+		if not bounds.has_point(DisplayServer.mouse_get_position()):
+			hide_menu()
+			return
+	_refresh_work_label(_content)
 
 func _refresh_work_label(node: Node) -> void:
 	if node is Button and node.get_meta("action_id", "") == "assistant_work_mode":
 		var service: Node = FeatureServices.get_provider("work_mode")
 		if service != null: node.text = service.menu_label()
 	for child in node.get_children(): _refresh_work_label(child)
+

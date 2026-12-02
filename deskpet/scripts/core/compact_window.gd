@@ -37,6 +37,8 @@ func _keep_above_taskbar() -> void:
 func _bounds(node: Node) -> Rect2:
 	var result := Rect2()
 	if node is CanvasItem and not node.is_visible_in_tree(): return result
+	if node is Sprite2D and node.has_meta("photo_frame_bounds"):
+		return node.get_global_transform() * node.get_rect()
 	var texture: Texture2D
 	var offset := Vector2.ZERO
 	if node is AnimatedSprite2D and node.sprite_frames != null:

@@ -19,6 +19,7 @@ const ACTIVITIES_CONFIG_PATH := "res://config/activities.json"
 @onready var activity_controller: PetActivityController = $ActivityController
 @onready var pet_menu: PetMenu = $PetMenu
 
+var photo_frame = preload("res://scripts/ui/photo_frame.gd").new()
 var character: Character = null
 var world_config: Dictionary = {}
 var behavior_config: Dictionary = {}
@@ -86,6 +87,8 @@ func setup(config_path: String = WORLD_CONFIG_PATH) -> bool:
 		return _fail("Could not load activities config: %s" % ConfigLoader.last_error)
 	if not activity_controller.setup(state_machine, furniture_manager, character, activities_config):
 		return _fail("Activity controller setup failed.")
+	photo_frame.character = character
+	add_child(photo_frame)
 	pet_input.context_menu_requested.connect(_on_context_menu_requested)
 	pet_menu.action_selected.connect(_on_menu_action_selected)
 	activity_controller.activity_started.connect(_on_activity_started)
@@ -209,11 +212,15 @@ func get_activity_controller() -> PetActivityController:
 
 func _on_context_menu_requested(screen_position: Vector2) -> void:
 	var entries := activity_controller.get_menu_entries()
+	entries.append({"id":"photo_frame","label":"编辑相框"})
 	entries.append_array(FeatureServices.get_menu_entries())
 	pet_menu.show_actions(entries, screen_position)
 
 
 func _on_menu_action_selected(activity_id: String) -> void:
+	if activity_id == "photo_frame":
+		photo_frame.open_editor()
+		return
 	if activity_id.begins_with("assistant_"):
 		FeatureServices.handle_menu_action(activity_id)
 		return

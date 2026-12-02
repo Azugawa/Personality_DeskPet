@@ -1,7 +1,7 @@
 param(
  [string]$Godot = 'E:\Godot.exe\Godot_v4.7.2-stable_win64_console.exe',
  [string]$Iscc = 'E:\DeskPet\build\tooling\InnoSetup\ISCC.exe',
- [string]$Version = '0.3.10'
+ [string]$Version = '0.4.0'
 )
 $ErrorActionPreference = 'Continue'
 $PSNativeCommandUseErrorActionPreference = $false
@@ -31,3 +31,5 @@ $manifest | ConvertTo-Json | Set-Content -Encoding utf8 (Join-Path $repo 'build/
 Write-Output $installer
 
 & (Join-Path $PSScriptRoot "build_chunks.ps1") -Version $Version
+
+if ($Version -eq "0.4.0") { Copy-Item (Join-Path $repo "celebrations/gift-100.json") (Join-Path $repo "build/installer/gift-100.json") -Force }

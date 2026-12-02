@@ -1,4 +1,4 @@
-param([string]$Version = "0.3.10", [string]$NotesFile = "")
+param([string]$Version = "0.4.0", [string]$NotesFile = "")
 $ErrorActionPreference = 'Stop'
 $env:GCM_INTERACTIVE = 'never'
 $credentialResult = "protocol=https`nhost=github.com`n`n" | git credential fill
@@ -23,6 +23,7 @@ $body = @{
 if ($existing) { $release = $existing } else { $release = Invoke-RestMethod -Method Post -Uri $api -Headers $headers -ContentType 'application/json; charset=utf-8' -Body ([Text.Encoding]::UTF8.GetBytes($body)) }
 $manifest = Get-Content 'E:/DeskPet/build/installer/update.json' -Raw | ConvertFrom-Json
 $filenames = @("DeskPet-Setup-$Version.exe","update.json") + @($manifest.resource_update.chunks | ForEach-Object { ([Uri]$_.url).Segments[-1] } | Select-Object -Unique)
+if ($Version -eq "0.4.0") { $filenames += "gift-100.json" }
 foreach ($filename in $filenames) {
  $asset = @($release.assets) | Where-Object name -eq $filename
  if ($asset) { if ($asset.size -ne (Get-Item (Join-Path "E:/DeskPet/build/installer" $filename)).Length) { throw "Existing size mismatch" }; Write-Output "Verified existing $filename"; continue }

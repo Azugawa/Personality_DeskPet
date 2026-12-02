@@ -48,6 +48,7 @@ func _ready() -> void:
 			debug_overlay.bind_pet_world(pet_world)
 		add_child(debug_overlay)
 
+	add_child(preload("res://scripts/core/gift_window.gd").new())
 	print("[Main] Ready. desktop_mode=%s debug_overlay=%s world=%s" % [
 		str(desktop_mode), str(debug_overlay != null), str(pet_world.world_config.get("world_id", ""))
 	])
